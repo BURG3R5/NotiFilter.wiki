@@ -1,1 +1,1 @@
-Welcome to the NotiFilter wiki!
+Welcome to the NotiFilter wiki! Check out the [FAQs](https://github.com/BURG3R5/NotiFilter/wiki/Frequently-Asked-Questions) and the [tips](https://github.com/BURG3R5/NotiFilter/wiki/Tips) to get started.

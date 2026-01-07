@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 ## Does NotiFilter require root access?
 
 No, NotiFilter does not require root access to function.

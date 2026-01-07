@@ -1,8 +1,8 @@
-## Does NotiFilter require root access?
+### Does NotiFilter require root access?
 
 No, NotiFilter does not require root access to function.
 
-## What permissions does NotiFilter need and why?
+### What permissions does NotiFilter need and why?
 
 NotiFilter requires the following permissions:
 
@@ -13,7 +13,7 @@ Additionally, the following optional permissions are requested for enhanced func
 
 - [REQUEST_IGNORE_BATTERY_OPTIMIZATIONS](https://developer.android.com/reference/android/Manifest.permission#REQUEST_IGNORE_BATTERY_OPTIMIZATIONS) - to prevent app from being killed in the background
 
-## Isn't there notification management already built into Android? Why use NotiFilter?
+### Isn't there notification management already built into Android? Why use NotiFilter?
 
 Yes, Android does have some built-in notification management options. However...
 
@@ -23,7 +23,7 @@ Yes, Android does have some built-in notification management options. However...
 
 Hence, NotiFilter!
 
-## What are some use-cases for NotiFilter?
+### What are some use-cases for NotiFilter?
 
 Personally, I use NotiFilter to get rid of the following notifications:
 

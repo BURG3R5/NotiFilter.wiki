@@ -1,3 +1,13 @@
+### Isn't there notification management already built into Android? Why use NotiFilter?
+
+Yes, Android does have some built-in notification management options like categories and DND. However...
+
+1. Many apps do not correctly categorize their notifications, often sending ads through the same category as important security alerts.
+2. Notifications from the system or about on-going events are exempt from Android's built-in notification management.
+3. There is no ability to silence notifications based on keywords or specific content.
+
+Hence, NotiFilter!
+
 ### Does NotiFilter require root access?
 
 No, NotiFilter does not require root access to function.
@@ -13,15 +23,16 @@ Additionally, the following optional permissions are requested for enhanced func
 
 - [REQUEST_IGNORE_BATTERY_OPTIMIZATIONS](https://developer.android.com/reference/android/Manifest.permission#REQUEST_IGNORE_BATTERY_OPTIMIZATIONS) - to prevent app from being killed in the background
 
-### Isn't there notification management already built into Android? Why use NotiFilter?
+### Why does Google Play Protect flag NotiFilter as potentially harmful?
 
-Yes, Android does have some built-in notification management options. However...
+Google Play Protect intends to keep inexperienced users safe from installing malicious apps. Here is (probably) why its algorithms don't trust NotiFilter:
 
-1. Many apps do not correctly categorize their notifications, often sending ads through the same category as important security alerts.
-2. Notifications from the system or about on-going events are exempt from Android's built-in notification management.
-3. There is no ability to silence notifications based on keywords or specific content.
-
-Hence, NotiFilter!
+- Permissions: The permissions NotiFilter uses (see above) are often used by spyware/adware apps.
+  - Why you are safe: NotiFilter doesn't have network access, and all required permissions correspond to the app's core functionality.
+- Import/Export: The filter import/export feature uses raw JSON files, which could potentially be used to deliver malicious payloads. Plus, the libraries used for this are reflective and dynamic in nature.
+  - Why you are safe: The feature is opt-in and requires user action to function. The app is open-source, so anyone can verify that the app doesn't do anything except what is strictly necessary for the core functionality.
+- Google: Google despises (non-OEM) apps that help users take control of their own device. Genuinely, a lot of Android APIs are being locked away from developers, even in sideloaded apps. Big Brother doesn't like competition.
+  - Why you are safe: Unlike Google, I don't own the world's largest advertising business. I wouldn't know what to do with your data even if I collected it.
 
 ### What are some use-cases for NotiFilter?
 

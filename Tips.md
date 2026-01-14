@@ -4,6 +4,7 @@
 2. Include keywords in the filter, but avoid making them too specific. For example,
    1. Instead of "Your order #12345 has been shipped", use "shipped". 
    2. Instead of "Meeting", use "Meeting with Neil".
+3. While choosing the target for your regex pattern, prefer the most specific one. The default accepts a match anywhere in the notification title or content, but "title only" or "content only" are safer options.
 
 ### Curating history
 

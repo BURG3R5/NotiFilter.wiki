@@ -1,6 +1,6 @@
-Filters will be triggered if either the notification's title or its body matches against the patterns.
+For each filter, you will have to choose which part of the notifications to target, and enter one or two regex patterns to be used while matching. You can target the title, or the content, or either, or both. If you choose to target both, you will have to enter two patterns.
 
-Let's say you wish to target notifications with titles of the format "Charging started (27 m until full)". This can be targeted using several patterns.
+Let's say you wish to target notifications titles of the format "Charging started (27 m until full)". This can be achieved using several patterns.
 
 #### Contains a certain keyword at any location
 
@@ -43,4 +43,8 @@ until full\)$
 ^Charging started \(.* until full\)$
 ```
 
-Use these templates to build your own pattern. You can visit [regexr.com](https://regexr.com/) to learn regex, as well as build & test patterns.
+
+***
+
+
+Use these templates to build your own pattern. You can visit [regexr.com](https://regexr.com/) to learn more about regex, as well as build & test patterns. If you're having difficulty targetting certain notifications, you can [raise an issue](https://github.com/BURG3R5/NotiFilter/issues/new?template=BLANK_ISSUE) describing your situation.

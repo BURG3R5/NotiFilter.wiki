@@ -19,9 +19,10 @@ NotiFilter requires the following permissions:
 - [BIND_NOTIFICATION_LISTENER_SERVICE](https://developer.android.com/reference/android/Manifest.permission#BIND_NOTIFICATION_LISTENER_SERVICE) - to listen and react to notifications
 - [QUERY_ALL_PACKAGES](https://developer.android.com/reference/android/Manifest.permission#QUERY_ALL_PACKAGES) - to search through installed apps while adding filters
 
-Additionally, the following optional permissions are requested for enhanced functionality:
+Additionally, the following permissions are included in the app manifest but only utilized when triggered by the user:
 
-- [REQUEST_IGNORE_BATTERY_OPTIMIZATIONS](https://developer.android.com/reference/android/Manifest.permission#REQUEST_IGNORE_BATTERY_OPTIMIZATIONS) - to prevent app from being killed in the background
+- [REQUEST_IGNORE_BATTERY_OPTIMIZATIONS](https://developer.android.com/reference/android/Manifest.permission#REQUEST_IGNORE_BATTERY_OPTIMIZATIONS) - to request exemption from background usage restrictions
+- [FOREGROUND_SERVICE_SPECIAL_USE](https://developer.android.com/reference/android/Manifest.permission#FOREGROUND_SERVICE_SPECIAL_USE) - to optionally promote to the core service to foreground, avoiding aggressive OS optimizations
 
 ### Why does Google Play Protect flag NotiFilter as potentially harmful?
 

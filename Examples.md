@@ -2,14 +2,14 @@ For each filter, you will have to choose which part of the notifications to targ
 
 Let's say you wish to target notifications titles of the format "Charging started (27 m until full)". This can be achieved using several patterns.
 
-#### Contains a certain keyword at any location
+#### Contains a certain string somewhere
 
 ```regex
 Charging
 ```
 
 ```regex
-until
+until full
 ```
 
 > [!CAUTION]
@@ -43,8 +43,31 @@ until full\)$
 ^Charging started \(.* until full\)$
 ```
 
+***
+
+Here are some other templates you may find useful:
+
+#### Contains one one or more strings from a list
+
+```regex
+keyword|another string|yet another
+```
+
+#### Doesn't contain a certain string anywhere
+
+```regex
+^(?!.*(your string))
+```
+
+#### Doesn't contain any string from a list
+
+```regex
+^(?!.*(keyword|another string|yet another))
+```
 
 ***
 
 
-Use these templates to build your own pattern. You can visit [regexr.com](https://regexr.com/) to learn more about regex, as well as build & test patterns. If you're having difficulty targetting certain notifications, you can [raise an issue](https://github.com/BURG3R5/NotiFilter/issues/new?template=BLANK_ISSUE) describing your situation.
+Use these templates to build your own pattern. You can visit [regexr.com](https://regexr.com/) to learn more about regex, as well as build & test patterns. For advanced patterns, you can use [this](https://pl.kotl.in/V6tvyu0vC) playground to test against the actual Kotlin regex engine.
+
+If you're having difficulty targetting certain notifications, you can [raise an issue](https://github.com/BURG3R5/NotiFilter/issues/new?template=BLANK_ISSUE) describing your situation.

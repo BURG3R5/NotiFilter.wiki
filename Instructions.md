@@ -13,7 +13,7 @@
 ### Managing filters
 
 1. Tap on a filter to expand it.
-2. The three icons correspond to "toggle history", "toggle filter", and "delete filter".
+2. The four icons correspond to "toggle history", "toggle filter", "edit filter", and "delete filter".
 
 ### Configuring the app
 

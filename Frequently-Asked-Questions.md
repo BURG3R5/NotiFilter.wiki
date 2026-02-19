@@ -23,6 +23,7 @@ Additionally, the following permissions are included in the app manifest but onl
 
 - [BIND_ACCESSIBILITY_SERVICE](https://developer.android.com/reference/android/Manifest.permission#BIND_ACCESSIBILITY_SERVICE) - to execute `TAP_NOTIFICATION` actions, if any
 - [POST_NOTIFICATIONS](https://developer.android.com/reference/android/Manifest.permission#POST_NOTIFICATIONS): to execute `ALERT` actions, if any
+- [ACCESS_NOTIFICATION_POLICY](https://developer.android.com/reference/android/Manifest.permission#ACCESS_NOTIFICATION_POLICY): to execute `DISTURB` actions, if any
 - [REQUEST_IGNORE_BATTERY_OPTIMIZATIONS](https://developer.android.com/reference/android/Manifest.permission#REQUEST_IGNORE_BATTERY_OPTIMIZATIONS) - to request exemption from background usage restrictions
 - [FOREGROUND_SERVICE_SPECIAL_USE](https://developer.android.com/reference/android/Manifest.permission#FOREGROUND_SERVICE_SPECIAL_USE) - to optionally promote to the core service to foreground, avoiding aggressive OS optimizations
 

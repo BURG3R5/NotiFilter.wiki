@@ -27,6 +27,8 @@ Additionally, the following permissions are included in the app manifest but onl
 - [REQUEST_IGNORE_BATTERY_OPTIMIZATIONS](https://developer.android.com/reference/android/Manifest.permission#REQUEST_IGNORE_BATTERY_OPTIMIZATIONS) - to request exemption from background usage restrictions
 - [FOREGROUND_SERVICE_SPECIAL_USE](https://developer.android.com/reference/android/Manifest.permission#FOREGROUND_SERVICE_SPECIAL_USE) - to optionally promote to the core service to foreground, avoiding aggressive OS optimizations
 
+Other permissions may be used by libraries to manage tasks, such as widget updates.
+
 ### Why does Google Play Protect flag NotiFilter as potentially harmful?
 
 Google Play Protect intends to keep inexperienced users safe from installing malicious apps. Here is (probably) why its algorithms don't trust NotiFilter:

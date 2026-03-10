@@ -3,11 +3,12 @@
 1. Tap the ➕ icon.
 2. Select a notification to base the filter on, or "Skip" if you wish to choose the package manually.
 3. Use the text field to search for the app/package to target. You can search for the app name or the package string.
-4. Choose which part of the notification you wish to target, and enter valid regex. This can be as simple as a plain keyword, or as complex as a full-fledged pattern. Refer to the [examples](https://github.com/BURG3R5/NotiFilter/wiki/Examples) and [tips](https://github.com/BURG3R5/NotiFilter/wiki/Tips) for more information.
+4. Choose which part of the notification you wish to target, and enter valid regex, or generate from the notification data. This can be as simple as a plain keyword, or as complex as a full-fledged pattern. Refer to the [examples](https://github.com/BURG3R5/NotiFilter/wiki/Examples) and [tips](https://github.com/BURG3R5/NotiFilter/wiki/Tips) for more information.
 5. Select an action to perform when the filter is matched against an incoming notification. The default is dismissal.
-    * If you wish for a button to be pressed, enter another regex pattern to target a button to press.
-    * If you wish them to collected into batches, choose the batch length.
-6. Set a schedule for the filter to be active during. The default is all day, everyday.
+    * Some actions require additional permissions.
+    * Some actions require additional inputs.
+6. Choose whether or not the caught notifications should be displayed in (a) the in-app history and (b) the home-screen widget.
+7. Set a schedule for the filter to be active during. The default is all day, everyday.
     * This is especially important for the `DELAY` action: Whenever the filter becomes inactive, the delayed notifications will be released.
 
 ### Managing filters
@@ -17,4 +18,4 @@
 
 ### Configuring the app
 
-Tap the ⚙ icon in the top left to head to app settings.
+Tap the ⚙ icon in the top-right to head to app settings.

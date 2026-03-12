@@ -15,3 +15,4 @@
 ### Miscellaneous
 
 1. If notifications aren't being filtered instantly/still creating an initial disturbance, try disabling battery optimizations for NotiFilter. This can be done from the Settings screen.
+2. To match an arbitrary emoji, use `\p{Emoji}` in your pattern. The behavior and usage is similar to `\d` for matching an arbitrary digit.

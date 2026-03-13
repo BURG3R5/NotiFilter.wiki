@@ -65,6 +65,15 @@ keyword|another string|yet another
 ^(?!.*(keyword|another string|yet another))
 ```
 
+#### Contains an emoji
+
+```regex
+\p{Emoji}
+```
+
+> [!NOTE]
+> This is a custom helper implemented in NotiFilter. The behavior and usage is similar to `\d` and `\s`.
+
 ***
 
 

@@ -56,7 +56,7 @@ Personally, I use NotiFilter to get rid of the following notifications:
 
 You can use the regex pattern `.*` to match every notification from the selected app.
 
-### Why isn't there an option for simple case-insensitive keyword-search filters?
+### Why regex? Why isn't there an option for simple case-insensitive keyword-search filters?
 
 Starting with a simple system and adding complexity (as per user requirements/demands) is difficult: I would have to design and test the rules of this new string-matching system myself. Also, it would (probably) be pretty useless outside of this one app. Using regex—a system that has been designed well + tested in the field for years + is known to many users already—allows me to focus on the actual execution-logic of the app.
 

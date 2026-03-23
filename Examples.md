@@ -74,8 +74,16 @@ keyword|another string|yet another
 > [!NOTE]
 > This is a custom helper implemented in NotiFilter. The behavior and usage is similar to `\d` and `\s`.
 
-***
+#### Matches a certain string but ignores case
 
+```regex
+(?i)your string(?-i)
+```
+
+> [!NOTE]
+> Other mode-modifiers can also be used. Test your pattern in the playground linked below.
+
+***
 
 Use these templates to build your own pattern. You can visit [regexr.com](https://regexr.com/) to learn more about regex, as well as build & test patterns. For advanced patterns, you can use [this](https://pl.kotl.in/V6tvyu0vC) playground to test against the actual Kotlin regex engine.
 

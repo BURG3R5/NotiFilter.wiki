@@ -81,7 +81,7 @@ keyword|another string|yet another
 ```
 
 > [!NOTE]
-> Other mode-modifiers can also be used. Test your pattern in the playground linked below.
+> Other [mode-modifiers](https://www.rexegg.com/regex-quickstart.php#modifiers) can also be used. Test your pattern in the playground linked below.
 
 ***
 

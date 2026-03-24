@@ -85,6 +85,6 @@ keyword|another string|yet another
 
 ***
 
-Use these templates to build your own pattern. You can visit [regexr.com](https://regexr.com/) to learn more about regex, as well as build & test patterns. For advanced patterns, you can use [this](https://pl.kotl.in/V6tvyu0vC) playground to test against the actual Kotlin regex engine.
+Use these templates to build your own pattern. You can visit [rexegg.com](https://www.rexegg.com/regex-quickstart.php#ref) to learn regex (refer to the Java engine), and [regexr.com](https://regexr.com/) to build & test patterns. For advanced patterns, it might be a good idea to test against the actual Kotlin regex engine, which you can do in [this](https://pl.kotl.in/V6tvyu0vC) playground.
 
 If you're having difficulty targetting certain notifications, you can [raise an issue](https://github.com/BURG3R5/NotiFilter/issues/new?template=BLANK_ISSUE) describing your situation.

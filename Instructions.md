@@ -14,7 +14,8 @@
 ### Managing filters
 
 1. Tap on a filter to expand it.
-2. The four icons correspond to "toggle history", "toggle filter", "edit filter", and "delete filter".
+2. The four icons correspond to "reorder filters", "toggle history", "toggle filter", "edit filter", and "delete filter".
+    * Reorder filters: Use this to adjust your filters' priorities. Once in "reordering mode", use the arrow buttons to move filters, and tap ✔ when done. Only the 'top' filter matching a notification will be executed. The default priorities match the creation order.
 
 ### Configuring the app
 

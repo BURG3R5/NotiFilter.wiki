@@ -1,4 +1,4 @@
-For `REPLACE` actions, you can use the following placeholders to use data from the original notification (ON) in the new one:
+For `REPLACE` actions, you can use the following placeholders to utilize data from the original notification (ON) in the new one:
 
 |  Placeholder  |             Description              |             Example              |
 |---------------|--------------------------------------|----------------------------------|

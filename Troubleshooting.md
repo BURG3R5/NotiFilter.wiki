@@ -11,4 +11,4 @@ NotiFilter requires a `NotificationListenerService` which needs to be initialize
 These steps are apparently necessary to ensure that NotiFilter works in the background and never loses access to device notifications.
 
 > [!NOTE]
-> These steps are paraphrased from a [report](https://github.com/BURG3R5/NotiFilter/issues/108#issue-4770556648) by user CplShephard. This solution has not tested by the developer.
+> These steps are paraphrased from a [report](https://github.com/BURG3R5/NotiFilter/issues/108#issue-4770556648) by user CplShephard. This solution has not been tested by the developer.

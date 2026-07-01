@@ -1,4 +1,4 @@
-## Stuck on "Waiting for OS to initialize notification listener service…"
+## Stuck on "Waiting for OS to initialize notification listener service"
 
 NotiFilter requires a `NotificationListenerService` which needs to be initialized by the operating system. It asks for the relevant permissions on the onboarding screens. However, some OEMs (manufacturers/brands) have additional restrictions on permissions. If the app is stuck on the home screen with the above message, try the following:
 
